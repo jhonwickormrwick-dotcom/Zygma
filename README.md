@@ -18,7 +18,7 @@ No cloud uploads. No subscriptions. No watermarks. No telemetry.
 
 ---
 
-## Why Zygma?
+## Why our app?
 
 Most mobile video editors lock auto-captions, subject cutout, and voice denoising behind cloud subscriptions and struggle on budget hardware. **Zygma** runs everything locally on your device:
 
